@@ -1,0 +1,23 @@
+# Core data & ML
+pandas
+numpy
+statsmodels
+scikit-learn
+lightgbm
+xgboost
+optuna
+
+# Visualization
+seaborn
+matplotlib
+
+# Experiment tracking
+mlflow
+
+# API & validation
+fastapi
+uvicorn[standard]
+pydantic
+
+# Misc
+python-dotenv

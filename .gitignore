@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# --- IDEs ---
+# PyCharm
+.idea/
+
+# --- Data ---
+data/raw/
+data/processed/
+
+# --- MLflow ---
+mlruns/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
